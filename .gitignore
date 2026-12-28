@@ -1,0 +1,10 @@
+# Made by the build, or not ours to share
+*.ufw
+*.wad
+*.bin
+*-names.tar.xz
+flash-log.txt
+*.part
+__pycache__/
+doom-data/work/
+firmware/jieli-ble-badge-research/
